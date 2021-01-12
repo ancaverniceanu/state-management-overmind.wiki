@@ -47,3 +47,5 @@ ReactDOM.render(
 ```
 
 Nice comparison between Redux and Overmind.js here: https://blog.bitsrc.io/making-state-management-easier-with-overmindjs-5fcdd87e8c8e
+
+Codesandbox simple todo example: https://codesandbox.io/s/overmind-todomvc-typescript-39h7y?fontsize=14
